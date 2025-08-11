@@ -37,12 +37,12 @@ class TrendingRecipe extends StatelessWidget {
             body: Consumer<TrendingRecipeViewModel>(
               builder: (context, vm, child) {
                 if (vm.isLoading) {
-                  return const Center(child: CircularProgressIndicator());
+                  return Center(child: CircularProgressIndicator());
                 }
                 if (vm.recipes.isEmpty) {
-                  return const Center(
+                  return Center(
                     child: Text(
-                      "Bu kategoriyada ovqatlar topilmadi.",
+                      "Topilmadi",
                       style: TextStyle(color: Colors.white),
                     ),
                   );
